@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GPA–CGPA Calculator</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header>
+    <h1>GPA Calculator for SUST STATISTICS 34</h1>
+  </header>
+
+  <main>
+    <section id="semester-selection">
+      <label for="semester">Select Semester:</label>
+      <select id="semester">
+        <option value="">-- Select Semester --</option>
+      </select>
+    </section>
+
+    <section id="course-table">
+      <h2>Courses</h2>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Course Code</th>
+              <th>Course Title</th>
+              <th>Credits</th>
+              <th>Grade Input</th>
+            </tr>
+          </thead>
+          <tbody id="courses"></tbody>
+        </table>
+      </div>
+      <button id="calculate-gpa" style="margin-top: 1rem; display: none;">Calculate GPA</button>
+    </section>
+
+    <section id="gpa-result" style="display: none;">
+      <h2>GPA Result</h2>
+      <p>GPA for this semester: <span id="gpa">0.00</span> <span id="gpa-emoji"></span></p>
+    </section>
+  </main>
+
+  <script src="scripts/data.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>

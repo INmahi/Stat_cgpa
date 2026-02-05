@@ -1,0 +1,62 @@
+[
+  {
+    "percentage": "80% and above",
+    "letter_grade": "A+",
+    "grade_point": 4.00,
+    "source": "Shahjalal University"
+  },
+  {
+    "percentage": "75% to < 80%",
+    "letter_grade": "A",
+    "grade_point": 3.75,
+    "source": "Shahjalal University"
+  },
+  {
+    "percentage": "70% to < 75%",
+    "letter_grade": "A-",
+    "grade_point": 3.50,
+    "source": "Shahjalal University"
+  },
+  {
+    "percentage": "65% to < 70%",
+    "letter_grade": "B+",
+    "grade_point": 3.25,
+    "source": "Shahjalal University"
+  },
+  {
+    "percentage": "60% to < 65%",
+    "letter_grade": "B",
+    "grade_point": 3.00,
+    "source": "Shahjalal University"
+  },
+  {
+    "percentage": "55% to < 60%",
+    "letter_grade": "B-",
+    "grade_point": 2.75,
+    "source": "Shahjalal University"
+  },
+  {
+    "percentage": "50% to < 55%",
+    "letter_grade": "C+",
+    "grade_point": 2.50,
+    "source": "Shahjalal University"
+  },
+  {
+    "percentage": "45% to < 50%",
+    "letter_grade": "C",
+    "grade_point": 2.25,
+    "source": "Shahjalal University"
+  },
+  {
+    "percentage": "40% to < 45%",
+    "letter_grade": "C-",
+    "grade_point": 2.00,
+    "source": "Shahjalal University"
+  },
+  {
+    "percentage": "Less than 40%",
+    "letter_grade": "F",
+    "grade_point": 0.00,
+    "source": "Shahjalal University"
+  }
+]

@@ -1,0 +1,127 @@
+{
+  "program": "B.Sc. (Honours) in Statistics",
+  "total_core_credits": 140.0,
+  "optional_credits": 4.0,
+  "semesters": [
+    {
+      "name": "First Year First Semester",
+      "total_credits": 14.0,
+      "courses": [
+        { "code": "STA 1151", "title": "Principles of Statistics", "credits": 3.0 },
+        { "code": "STA 1152", "title": "Principles of Statistics Lab", "credits": 2.0 },
+        { "code": "MAT 1103", "title": "Basic Algebra", "credits": 3.0 },
+        { "code": "MAT 1104", "title": "Calculus", "credits": 3.0 },
+        { "code": "ENG 1105", "title": "English Language", "credits": 2.0 },
+        { "code": "STA 1150", "title": "Presentation & Viva Voce", "credits": 1.0 }
+      ]
+    },
+
+    {
+      "name": "First Year Second Semester",
+      "total_credits": 18.5,
+      "courses": [
+        { "code": "STA 1251", "title": "Introduction to Probability", "credits": 3.0 },
+        { "code": "STA 1253", "title": "Sampling Techniques – I", "credits": 3.0 },
+        { "code": "STA 1254", "title": "Sampling Techniques – I Lab", "credits": 2.0 },
+        { "code": "STA 1256", "title": "Introduction to Computer and SPSS Lab", "credits": 1.5 },
+        { "code": "SPS 1205", "title": "Introduction to Financial Mathematics", "credits": 3.0 },
+        { "code": "MAT 1207", "title": "Linear Algebra", "credits": 3.0 },
+        { "code": "ENG 1209", "title": "Academic Writing", "credits": 2.0 },
+        { "code": "STA 1250", "title": "Presentation & Viva Voce", "credits": 1.0 }
+      ]
+    },
+
+    {
+      "name": "Second Year First Semester",
+      "total_credits": 16.5,
+      "courses": [
+        { "code": "STA 2151", "title": "Probability Distributions", "credits": 3.0 },
+        { "code": "STA 2153", "title": "Theory of Statistics", "credits": 3.0 },
+        { "code": "STA 2154", "title": "Theory of Statistics Lab", "credits": 2.0 },
+        { "code": "STA 2156", "title": "Statistical Computing: C++ & STATA Lab", "credits": 1.5 },
+        { "code": "MAT 2105", "title": "Advanced Calculus & Differential Equations", "credits": 3.0 },
+        { "code": "ECO 2107", "title": "Principles of Microeconomics", "credits": 3.0 },
+        { "code": "STA 2150", "title": "Presentation & Viva Voce", "credits": 1.0 }
+      ]
+    },
+
+    {
+      "name": "Second Year Second Semester",
+      "total_credits": 19.5,
+      "courses": [
+        { "code": "STA 2251", "title": "Regression Analysis – I", "credits": 3.0 },
+        { "code": "STA 2252", "title": "Regression Analysis – I Lab", "credits": 1.5 },
+        { "code": "MAT 2203", "title": "Numerical Methods", "credits": 3.0 },
+        { "code": "MAT 2205", "title": "Real Analysis", "credits": 3.0 },
+        { "code": "ECO 2207", "title": "Principles of Macroeconomics", "credits": 3.0 },
+        { "code": "CSE 2209", "title": "Database Management & Programming", "credits": 2.0 },
+        { "code": "CSE 2211", "title": "Database Management & Programming Lab", "credits": 3.0 },
+        { "code": "STA 2250", "title": "Presentation & Viva Voce", "credits": 1.0 }
+      ]
+    },
+
+    {
+      "name": "Third Year First Semester",
+      "total_credits": 17.5,
+      "courses": [
+        { "code": "STA 3151", "title": "Design & Analysis of Experiments – I", "credits": 3.0 },
+        { "code": "STA 3152", "title": "Design & Analysis of Experiments – I Lab", "credits": 2.0 },
+        { "code": "STA 3153", "title": "Statistical Inference", "credits": 3.0 },
+        { "code": "STA 3154", "title": "Statistical Inference Lab", "credits": 2.0 },
+        { "code": "STA 3155", "title": "Statistical Simulation & Data Analysis (R & Python)", "credits": 2.0 },
+        { "code": "STA 3156", "title": "Statistical Simulation & Data Analysis Lab", "credits": 1.5 },
+        { "code": "STA 3157", "title": "Linear Programming", "credits": 3.0 },
+        { "code": "STA 3150", "title": "Presentation & Viva Voce", "credits": 1.0 }
+      ]
+    },
+
+    {
+      "name": "Third Year Second Semester",
+      "total_credits": 16.0,
+      "courses": [
+        { "code": "STA 3251", "title": "Stochastic Processes", "credits": 3.0 },
+        { "code": "STA 3253", "title": "Demography", "credits": 3.0 },
+        { "code": "STA 3254", "title": "Demography Lab", "credits": 1.5 },
+        { "code": "STA 3256", "title": "Data Analysis with SAS Lab", "credits": 1.5 },
+        { "code": "STA 3257", "title": "Regression Analysis – II", "credits": 3.0 },
+        { "code": "STA 3258", "title": "Regression Analysis – II Lab", "credits": 2.0 },
+        { "code": "STA 3259", "title": "Field Work", "credits": 1.0 },
+        { "code": "STA 3250", "title": "Presentation & Viva Voce", "credits": 1.0 }
+      ]
+    },
+
+    {
+      "name": "Fourth Year First Semester",
+      "total_credits": 19.0,
+      "courses": [
+        { "code": "STA 4151", "title": "Economic Statistics", "credits": 3.0 },
+        { "code": "STA 4152", "title": "Economic Statistics Lab", "credits": 1.5 },
+        { "code": "STA 4153", "title": "Applied Statistics", "credits": 3.0 },
+        { "code": "STA 4154", "title": "Applied Statistics Lab", "credits": 1.5 },
+        { "code": "STA 4155", "title": "Design & Analysis of Experiments – II", "credits": 3.0 },
+        { "code": "STA 4156", "title": "Design & Analysis of Experiments – II Lab", "credits": 1.5 },
+        { "code": "STA 4157", "title": "Sampling Techniques – II", "credits": 3.0 },
+        { "code": "STA 4158", "title": "Sampling Techniques – II Lab", "credits": 1.5 },
+        { "code": "STA 4150", "title": "Presentation & Viva Voce", "credits": 1.0 }
+      ]
+    },
+
+    {
+      "name": "Fourth Year Second Semester",
+      "total_credits": 19.0,
+      "optional": 4.0,
+      "courses": [
+        { "code": "STA 4251", "title": "Multivariate Analysis", "credits": 3.0 },
+        { "code": "STA 4252", "title": "Multivariate Analysis Lab", "credits": 1.5 },
+        { "code": "STA 4253", "title": "Biostatistics & Epidemiology", "credits": 3.0 },
+        { "code": "STA 4254", "title": "Biostatistics & Epidemiology Lab", "credits": 3.0 },
+        { "code": "STA 4255", "title": "Generalized Linear Models", "credits": 3.5 },
+        { "code": "STA 4257", "title": "Research Methodology", "credits": 2.0 },
+        { "code": "STA 4261", "title": "Introduction to Data Science", "credits": 2.0 },
+        { "code": "STA 4258", "title": "Research Project", "credits": 2.0 },
+        { "code": "STA 4259", "title": "30 Days Comprehensive (Optional)", "credits": 4.0 },
+        { "code": "STA 4250", "title": "Presentation & Viva Voce", "credits": 1.0 }
+      ]
+    }
+  ]
+}
